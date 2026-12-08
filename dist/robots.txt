@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://versalo-h-jmg8sv.holden1853caulfield.chatgpt.site/sitemap.xml
